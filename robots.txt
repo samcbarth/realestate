@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+User-agent: AhrefsSiteAudit
+Disallow: /
+
 Sitemap: https://realestate.samcbarth.com/sitemap.xml

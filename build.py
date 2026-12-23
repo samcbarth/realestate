@@ -835,7 +835,7 @@ def write_static():
     urls = "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{TODAY}</lastmod></url>\n" for p in SITEMAP)
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n", encoding="utf-8")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nUser-agent: AhrefsSiteAudit\nDisallow: /\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (ROOT / "CNAME").write_text("realestate.samcbarth.com\n", encoding="utf-8")
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
 
